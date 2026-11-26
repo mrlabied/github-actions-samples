@@ -3,8 +3,6 @@ name: External Workflow call
 on:
   push:
     branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
 
 jobs:
   # Appels du workflow réutilisable
